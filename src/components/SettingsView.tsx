@@ -453,7 +453,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             </div>
 
             <a
-              href="/kati-bang-source.zip"
+              href={`${import.meta.env.BASE_URL}kati-bang-source.zip`}
               download="kati-bang-source.zip"
               className="mt-2 w-full min-h-[46px] px-4 py-2.5 rounded-2xl bg-[#0F5D46] hover:bg-[#0B4635] dark:bg-[#249F7A] dark:hover:bg-[#1E8767] text-white dark:text-[#08120F] text-sm font-semibold flex items-center justify-center gap-2 transition-colors"
             >

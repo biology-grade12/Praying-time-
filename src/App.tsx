@@ -115,7 +115,7 @@ export default function App() {
           try {
             new Notification('کاتی بانگ', {
               body: `کاتی بانگی ${PRAYER_LABELS_KU[prayer.key]} لە ${city.nameKu} (${prayer.formattedTime})`,
-              icon: '/pwa-192x192.png',
+              icon: `${import.meta.env.BASE_URL}pwa-192x192.png`,
             });
           } catch {
             // Ignore notification errors in restricted contexts
@@ -162,7 +162,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto h-full px-4 sm:px-6 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2.5 shrink-0">
             <img
-              src="/icon.svg"
+              src={`${import.meta.env.BASE_URL}icon.svg`}
               alt="کاتی بانگ"
               referrerPolicy="no-referrer"
               className="w-7 h-7 rounded-lg shrink-0"
