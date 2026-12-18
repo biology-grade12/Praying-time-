@@ -1,6 +1,0 @@
-{
-  "name": "کاتی بانگ — Kati Bang",
-  "description": "ئەپی کاتی بانگ و قیبلەنما و قورئان و زیکرەکان بە زمانی کوردی سۆرانی — ١٠٠٪ بێ ئینتەرنێت بۆ ئایفۆن و هەموو ئامێرەکان.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
